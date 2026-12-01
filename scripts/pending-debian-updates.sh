@@ -6,7 +6,7 @@
 # Usage: pending-debian-updates.sh <dpkg status file>
 set -euo pipefail
 
-debian_image="debian:13-slim@sha256:a99cfc517144bc59b1978475ec53b46ecabec7e43635402ee5b77cc54cd1b20a"
+debian_image="debian:13-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
 
 status="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
 docker run --rm -v "$status:/tmp/status:ro" "$debian_image" sh -c \
